@@ -1,16 +1,18 @@
-## Hi there 👋
+### Victor Rodriguez
 
-<!--
-**vmrods/vmrods** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering leader for platforms where failure is expensive: fintech, payments and healthcare.
 
-Here are some ideas to get you started:
+**Now: Founder & CTO, Joining Clouds (2023–present)**
+- Built two fintech platforms from advisory to production, AI portfolio management and stock research with automated trading, for 50K users. Met SLOs of 99.99% availability, p95 API latency under 200 ms, sub-second price updates and 1,000 events/sec, with daily reconciliation of every account.
+- Four AI systems in production, each with evaluation, grounding checks, human approval and full traceability of model, data and output. One is a private retrieval platform on .NET with PostgreSQL vector search and self-hosted models, where every answer cites its source and golden-file tests in CI block quality regressions.
+- Maturity models for AI-assisted delivery (AI-DLC) and quality engineering, with DORA 2024 benchmarks and a simulator that forecasts timeline, staffing and value before a team commits.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Before that**
+- **Intermex (NASDAQ: IMXI), VP of Software Engineering:** 190+ engineers across Latin America and the U.S., 6M+ transactions a month in 21 countries at 99.997% uptime under SOC 2. Launched the company's first mobile app and rolled out new point-of-sale software to every store and retail agent.
+- **HCA Healthcare:** architecture behind platforms serving 750+ facilities under HIPAA; releases went from quarterly to four deployments a week.
+
+**Stack I work in:** C#/.NET · Angular · React · TypeScript · Python/FastAPI · PostgreSQL · SQL Server · Azure · Kubernetes · OpenTelemetry
+
+Client work is under NDA, so most of my code lives in private repositories.
+
+[LinkedIn](https://www.linkedin.com/in/vmrods) · [joiningclouds.com](https://joiningclouds.com) · English / Español
